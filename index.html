@@ -1,0 +1,1155 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guía Completa: Cómo Convertirse en Gerente de Proyecto SAP</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f8fafc;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #1e3a8a 0%, #3b82f6 100%);
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        header::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 100" fill="rgba(255,255,255,0.1)"><polygon points="0,0 1000,0 1000,100 0,50"/></svg>') no-repeat bottom;
+            background-size: cover;
+        }
+
+        .header-content {
+            position: relative;
+            z-index: 1;
+        }
+
+        .logo {
+            font-size: 3rem;
+            margin-bottom: 1rem;
+            color: #fbbf24;
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.2rem;
+            font-weight: 300;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+
+        /* Navigation */
+        nav {
+            background: rgba(30, 58, 138, 0.95);
+            backdrop-filter: blur(10px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 1rem 0;
+        }
+
+        .nav-menu {
+            display: flex;
+            list-style: none;
+            gap: 2rem;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .nav-menu a {
+            color: white;
+            text-decoration: none;
+            padding: 0.5rem 1rem;
+            border-radius: 25px;
+            transition: all 0.3s ease;
+            font-weight: 500;
+        }
+
+        .nav-menu a:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: translateY(-2px);
+        }
+
+        /* Sections */
+        section {
+            padding: 4rem 0;
+            scroll-margin-top: 80px;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 3rem;
+            color: #1e3a8a;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 100px;
+            height: 4px;
+            background: linear-gradient(90deg, #3b82f6, #fbbf24);
+            margin: 1rem auto;
+            border-radius: 2px;
+        }
+
+        /* Cards */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            border-top: 4px solid #3b82f6;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+        }
+
+        .card-icon {
+            font-size: 3rem;
+            color: #3b82f6;
+            margin-bottom: 1rem;
+        }
+
+        .card h3 {
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            color: #1e3a8a;
+        }
+
+        /* Skills Section */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .skill-category {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-left: 6px solid #3b82f6;
+        }
+
+        .skill-category.technical {
+            border-left-color: #10b981;
+        }
+
+        .skill-category.business {
+            border-left-color: #f59e0b;
+        }
+
+        .skill-list {
+            list-style: none;
+            margin-top: 1rem;
+        }
+
+        .skill-list li {
+            padding: 0.5rem 0;
+            position: relative;
+            padding-left: 2rem;
+        }
+
+        .skill-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: #10b981;
+            font-weight: bold;
+        }
+
+        /* Career Path */
+        .career-path {
+            position: relative;
+            padding: 2rem 0;
+        }
+
+        .timeline {
+            position: relative;
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 50%;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: linear-gradient(180deg, #3b82f6, #10b981);
+            transform: translateX(-50%);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin: 2rem 0;
+            padding: 0 2rem;
+        }
+
+        .timeline-item:nth-child(odd) {
+            text-align: right;
+        }
+
+        .timeline-item:nth-child(even) {
+            text-align: left;
+            margin-left: 50%;
+        }
+
+        .timeline-item:nth-child(odd) {
+            margin-right: 50%;
+        }
+
+        .timeline-content {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            position: relative;
+        }
+
+        .timeline-content::before {
+            content: '';
+            position: absolute;
+            top: 20px;
+            width: 0;
+            height: 0;
+            border: 10px solid transparent;
+        }
+
+        .timeline-item:nth-child(odd) .timeline-content::before {
+            right: -20px;
+            border-left-color: white;
+        }
+
+        .timeline-item:nth-child(even) .timeline-content::before {
+            left: -20px;
+            border-right-color: white;
+        }
+
+        .timeline-number {
+            position: absolute;
+            left: 50%;
+            top: 20px;
+            transform: translateX(-50%);
+            background: #3b82f6;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            z-index: 10;
+        }
+
+        /* Certifications */
+        .cert-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+
+        .cert-card {
+            background: white;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+            border: 2px solid transparent;
+        }
+
+        .cert-card:hover {
+            transform: translateY(-5px);
+            border-color: #3b82f6;
+        }
+
+        .cert-icon {
+            font-size: 4rem;
+            color: #f59e0b;
+            margin-bottom: 1rem;
+        }
+
+        /* FAQ */
+        .faq-container {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+
+        .faq-item {
+            background: white;
+            margin-bottom: 1rem;
+            border-radius: 10px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+
+        .faq-question {
+            padding: 1.5rem;
+            background: #f8fafc;
+            cursor: pointer;
+            font-weight: 500;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: background 0.3s ease;
+        }
+
+        .faq-question:hover {
+            background: #e2e8f0;
+        }
+
+        .faq-answer {
+            padding: 0 1.5rem;
+            max-height: 0;
+            overflow: hidden;
+            transition: all 0.3s ease;
+        }
+
+        .faq-item.active .faq-answer {
+            padding: 1.5rem;
+            max-height: 200px;
+        }
+
+        .faq-item.active .faq-question i {
+            transform: rotate(180deg);
+        }
+
+        /* Footer */
+        footer {
+            background: #1e3a8a;
+            color: white;
+            padding: 3rem 0;
+            text-align: center;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-bottom: 2rem;
+        }
+
+        .footer-section h3 {
+            margin-bottom: 1rem;
+            color: #fbbf24;
+        }
+
+        .footer-section a {
+            color: #cbd5e1;
+            text-decoration: none;
+            transition: color 0.3s ease;
+        }
+
+        .footer-section a:hover {
+            color: #fbbf24;
+        }
+
+        .social-links {
+            display: flex;
+            gap: 1rem;
+            justify-content: center;
+            margin-top: 1rem;
+        }
+
+        .social-links a {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            transition: all 0.3s ease;
+        }
+
+        .social-links a:hover {
+            background: #fbbf24;
+            transform: translateY(-3px);
+        }
+
+        /* Responsive */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2rem;
+            }
+
+            .subtitle {
+                font-size: 1rem;
+            }
+
+            .nav-menu {
+                gap: 1rem;
+            }
+
+            .nav-menu a {
+                padding: 0.3rem 0.8rem;
+                font-size: 0.9rem;
+            }
+
+            .timeline::before {
+                left: 20px;
+            }
+
+            .timeline-item {
+                margin-left: 0 !important;
+                margin-right: 0 !important;
+                padding-left: 60px;
+                text-align: left !important;
+            }
+
+            .timeline-number {
+                left: 20px;
+                transform: none;
+            }
+
+            .timeline-content::before {
+                left: -20px !important;
+                border-right-color: white !important;
+                border-left-color: transparent !important;
+            }
+
+            .section-title {
+                font-size: 2rem;
+            }
+        }
+
+        /* Smooth scrolling */
+        html {
+            scroll-behavior: smooth;
+        }
+
+        /* Animation classes */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header id="inicio">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-project-diagram"></i>
+                </div>
+                <h1>Guía Completa: Cómo Convertirse en Gerente de Proyecto SAP</h1>
+                <p class="subtitle">Explora el camino profesional, habilidades, certificaciones y estrategias clave para liderar proyectos SAP con éxito</p>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <div class="nav-container">
+                <ul class="nav-menu">
+                    <li><a href="#inicio">Inicio</a></li>
+                    <li><a href="#que-hace">¿Qué hace un PM SAP?</a></li>
+                    <li><a href="#habilidades">Habilidades</a></li>
+                    <li><a href="#carrera">Línea de carrera</a></li>
+                    <li><a href="#certificaciones">Certificaciones</a></li>
+                    <li><a href="#metodologias">Metodologías</a></li>
+                    <li><a href="#consejos">Consejos</a></li>
+                    <li><a href="#recursos">Recursos</a></li>
+                    <li><a href="#faq">FAQ</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ¿Qué hace un PM SAP? -->
+    <section id="que-hace">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-user-tie"></i>
+                ¿Qué hace un Gerente de Proyecto SAP?
+            </h2>
+            
+            <div class="cards-grid">
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>Planificación y Ejecución</h3>
+                    <p>Lidera proyectos de implementación y migración de SAP S/4HANA, desde la planificación inicial hasta el go-live y soporte post-implementación. Coordina todas las fases del proyecto asegurando cumplimiento de tiempos y presupuesto.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Gestión de Equipos</h3>
+                    <p>Coordina equipos multidisciplinarios que incluyen consultores funcionales, técnicos, analistas de negocio y usuarios finales. Facilita la comunicación efectiva entre todos los stakeholders del proyecto.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Control de Riesgos</h3>
+                    <p>Identifica, evalúa y mitiga riesgos del proyecto. Gestiona el alcance, cronograma y presupuesto, asegurando que el proyecto se mantenga alineado con los objetivos estratégicos del negocio.</p>
+                </div>
+            </div>
+
+            <div style="margin-top: 3rem; background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                <h3 style="color: #1e3a8a; margin-bottom: 1rem;">
+                    <i class="fas fa-lightbulb"></i>
+                    Diferencia clave: PM SAP vs PM Tradicional
+                </h3>
+                <p>Mientras que un Project Manager tradicional se enfoca en metodologías generales de gestión de proyectos, un PM SAP debe comprender la complejidad de los sistemas empresariales, los procesos de negocio integrados, y las particularidades de las implementaciones de S/4HANA como migraciones de datos, testing de integración, y gestión del cambio organizacional.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Habilidades -->
+    <section id="habilidades">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-brain"></i>
+                Habilidades Requeridas
+            </h2>
+
+            <div class="skills-container">
+                <div class="skill-category fade-in">
+                    <h3>
+                        <i class="fas fa-code"></i>
+                        Hard Skills
+                    </h3>
+                    <ul class="skill-list">
+                        <li>Conocimiento funcional de SAP S/4HANA (módulos FI, MM, SD, PP)</li>
+                        <li>Manejo de cronogramas y herramientas de PMO</li>
+                        <li>Experiencia en proyectos Greenfield y Brownfield</li>
+                        <li>Gestión de testing, cutover y go-live</li>
+                        <li>Comprensión de migraciones de datos</li>
+                        <li>Conocimiento de integraciones y interfaces</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category technical fade-in">
+                    <h3>
+                        <i class="fas fa-heart"></i>
+                        Soft Skills
+                    </h3>
+                    <ul class="skill-list">
+                        <li>Comunicación efectiva y presentaciones ejecutivas</li>
+                        <li>Liderazgo de equipos multiculturales</li>
+                        <li>Gestión de conflictos y negociación</li>
+                        <li>Toma de decisiones bajo presión</li>
+                        <li>Adaptabilidad y gestión del cambio</li>
+                        <li>Pensamiento crítico y resolución de problemas</li>
+                    </ul>
+                </div>
+
+                <div class="skill-category business fade-in">
+                    <h3>
+                        <i class="fas fa-briefcase"></i>
+                        Business Skills
+                    </h3>
+                    <ul class="skill-list">
+                        <li>Comprensión de procesos de negocio end-to-end</li>
+                        <li>Visión estratégica y alineación IT-Negocio</li>
+                        <li>Análisis de ROI y business case</li>
+                        <li>Gestión de stakeholders ejecutivos</li>
+                        <li>Conocimiento de industrias específicas</li>
+                        <li>Transformación digital y mejores prácticas</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Línea de carrera -->
+    <section id="carrera">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-route"></i>
+                Línea de Carrera Profesional
+            </h2>
+
+            <div class="career-path">
+                <div class="timeline">
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-number">1</div>
+                        <div class="timeline-content">
+                            <h3>Practicante / Asistente de Proyecto</h3>
+                            <p><strong>Duración:</strong> 6-12 meses</p>
+                            <p>Soporte en documentación, seguimiento de tareas, participación en reuniones de proyecto y apoyo administrativo al PM.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-number">2</div>
+                        <div class="timeline-content">
+                            <h3>Analista de PMO / Coordinador Junior</h3>
+                            <p><strong>Duración:</strong> 1-2 años</p>
+                            <p>Gestión de cronogramas, reportes de avance, coordinación de recursos y apoyo en la gestión de riesgos e issues.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-number">3</div>
+                        <div class="timeline-content">
+                            <h3>Líder de Equipo / PM Junior</h3>
+                            <p><strong>Duración:</strong> 2-3 años</p>
+                            <p>Liderazgo de workstreams específicos, gestión de equipos pequeños y responsabilidad sobre entregables clave del proyecto.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-number">4</div>
+                        <div class="timeline-content">
+                            <h3>Gerente de Proyecto SAP</h3>
+                            <p><strong>Duración:</strong> 3-5 años</p>
+                            <p>Responsabilidad completa sobre proyectos de implementación, gestión de presupuesto, stakeholders y equipos multidisciplinarios.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-number">5</div>
+                        <div class="timeline-content">
+                            <h3>Senior PM / Program Manager</h3>
+                            <p><strong>Duración:</strong> 3-5 años</p>
+                            <p>Gestión de múltiples proyectos, programas de transformación global y mentorship de PMs junior.</p>
+                        </div>
+                    </div>
+
+                    <div class="timeline-item fade-in">
+                        <div class="timeline-number">6</div>
+                        <div class="timeline-content">
+                            <h3>Director de Proyectos / CIO</h3>
+                            <p><strong>Duración:</strong> Posición ejecutiva</p>
+                            <p>Liderazgo estratégico de la organización, definición de roadmaps tecnológicos y gestión de portafolios de proyectos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Certificaciones -->
+    <section id="certificaciones">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-certificate"></i>
+                Certificaciones Recomendadas
+            </h2>
+
+            <div class="cert-grid">
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">
+                        <i class="fas fa-project-diagram"></i>
+                    </div>
+                    <h3>PMP - Project Management Professional</h3>
+                    <p>Certificación gold standard en gestión de proyectos reconocida globalmente por PMI. Esencial para credibilidad profesional.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Más información</a>
+                </div>
+
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">
+                        <i class="fas fa-sync-alt"></i>
+                    </div>
+                    <h3>Scrum Master / Agile PM</h3>
+                    <p>Certificaciones en metodologías ágiles como CSM, SAFe, o PSM para liderar proyectos con enfoques adaptativos.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Más información</a>
+                </div>
+
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>SAP Activate Project Manager</h3>
+                    <p>Certificación específica de SAP en metodología Activate para implementaciones de S/4HANA (C_ACTIVATE12).</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Más información</a>
+                </div>
+
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">
+                        <i class="fas fa-cogs"></i>
+                    </div>
+                    <h3>ITIL v4</h3>
+                    <p>Framework para gestión de servicios IT, crucial para la fase de soporte y operación post go-live.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Más información</a>
+                </div>
+
+                <div class="cert-card fade-in">
+                    <div class="cert-icon">
+                        <i class="fas fa-chart-bar"></i>
+                    </div>
+                    <h3>Certificaciones Funcionales SAP</h3>
+                    <p>Certificaciones opcionales en módulos específicos (FI, MM, SD) para PMs con background funcional.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Más información</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Metodologías -->
+    <section id="metodologias">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-tools"></i>
+                Metodologías y Herramientas Clave
+            </h2>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(400px, 1fr)); gap: 3rem; margin-top: 3rem;">
+                <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                    <h3 style="color: #1e3a8a; margin-bottom: 2rem;">
+                        <i class="fas fa-map-marked-alt"></i>
+                        Metodologías
+                    </h3>
+                    
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="color: #3b82f6; margin-bottom: 0.5rem;">SAP Activate</h4>
+                        <p>Metodología moderna de SAP con 6 fases: Discover, Prepare, Explore, Realize, Deploy, Run. Combina mejores prácticas con enfoque ágil.</p>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="color: #3b82f6; margin-bottom: 0.5rem;">ASAP (Legacy)</h4>
+                        <p>Metodología tradicional de SAP, aún utilizada en algunos proyectos. Enfoque más estructurado y secuencial.</p>
+                    </div>
+
+                    <div style="margin-bottom: 2rem;">
+                        <h4 style="color: #3b82f6; margin-bottom: 0.5rem;">Agile / Scrum para SAP</h4>
+                        <p>Aplicación de principios ágiles en contextos SAP, con sprints, historias de usuario y entrega iterativa.</p>
+                    </div>
+
+                    <div>
+                        <h4 style="color: #3b82f6; margin-bottom: 0.5rem;">Hybrid PM Approaches</h4>
+                        <p>Combinación de metodologías tradicionales y ágiles según las necesidades específicas del proyecto.</p>
+                    </div>
+                </div>
+
+                <div style="background: white; padding: 2rem; border-radius: 15px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
+                    <h3 style="color: #1e3a8a; margin-bottom: 2rem;">
+                        <i class="fas fa-wrench"></i>
+                        Herramientas Comunes
+                    </h3>
+                    
+                    <div style="display: grid; gap: 1.5rem;">
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="fas fa-project-diagram" style="color: #3b82f6; font-size: 1.5rem;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Microsoft Project</h4>
+                                <p style="font-size: 0.9rem; color: #64748b;">Planificación de cronogramas y gestión de recursos</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="fab fa-jira" style="color: #3b82f6; font-size: 1.5rem;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Jira / Confluence</h4>
+                                <p style="font-size: 0.9rem; color: #64748b;">Gestión de tareas, issues y documentación</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="fas fa-cog" style="color: #3b82f6; font-size: 1.5rem;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">SAP Solution Manager</h4>
+                                <p style="font-size: 0.9rem; color: #64748b;">Gestión del ciclo de vida de aplicaciones SAP</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="fas fa-table" style="color: #3b82f6; font-size: 1.5rem;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Smartsheet / Excel</h4>
+                                <p style="font-size: 0.9rem; color: #64748b;">Tracking de avances y reportes ejecutivos</p>
+                            </div>
+                        </div>
+
+                        <div style="display: flex; align-items: center; gap: 1rem;">
+                            <i class="fas fa-comments" style="color: #3b82f6; font-size: 1.5rem;"></i>
+                            <div>
+                                <h4 style="margin-bottom: 0.25rem;">Teams / Slack</h4>
+                                <p style="font-size: 0.9rem; color: #64748b;">Comunicación y colaboración del equipo</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Consejos estratégicos -->
+    <section id="consejos">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-lightbulb"></i>
+                Consejos Estratégicos para Aspirar a PM SAP
+            </h2>
+
+            <div class="cards-grid">
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <h3>Comienza desde PMO</h3>
+                    <p>Inicia en un rol de soporte o PMO para aprender la dinámica de proyectos SAP. Involúcrate en documentación, testing, capacitaciones y gestión de issues para entender el ciclo completo.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-users-cog"></i>
+                    </div>
+                    <h3>Desarrollo Multidisciplinario</h3>
+                    <p>Desarrolla experiencia tanto con equipos funcionales como técnicos. Comprende los diferentes roles: analistas funcionales, desarrolladores ABAP, arquitectos técnicos y usuarios finales.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-rocket"></i>
+                    </div>
+                    <h3>Participa en Proyectos Completos</h3>
+                    <p>Busca oportunidades para participar en proyectos desde el inicio hasta el fin. La experiencia en go-lives y soporte post-implementación es invaluable para un PM SAP.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Únete a Consultoras SAP</h3>
+                    <p>Trabaja en consultoras especializadas que manejen implementaciones y migraciones S/4HANA. La exposición a múltiples clientes e industrias acelera tu aprendizaje.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-globe"></i>
+                    </div>
+                    <h3>Construye tu Marca Personal</h3>
+                    <p>Desarrolla tu presencia en LinkedIn, escribe artículos sobre proyectos SAP, comparte lecciones aprendidas y haz visibles tus certificaciones para atraer oportunidades.</p>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-network-wired"></i>
+                    </div>
+                    <h3>Networking Estratégico</h3>
+                    <p>Participa en eventos SAP, comunidades profesionales y grupos de LinkedIn. El networking es clave para acceder a proyectos internacionales y oportunidades de alto nivel.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Recursos útiles -->
+    <section id="recursos">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-book-open"></i>
+                Recursos Útiles
+            </h2>
+
+            <div class="cards-grid">
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-graduation-cap"></i>
+                    </div>
+                    <h3>openSAP</h3>
+                    <p>Plataforma gratuita de SAP con cursos sobre S/4HANA, metodologías de implementación, y mejores prácticas en gestión de proyectos.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Explorar cursos</a>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-university"></i>
+                    </div>
+                    <h3>SAP Learning Hub</h3>
+                    <p>Biblioteca completa de recursos de aprendizaje, simuladores y preparación para certificaciones oficiales de SAP.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Acceder</a>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-certificate"></i>
+                    </div>
+                    <h3>PMI Learning Library</h3>
+                    <p>Recursos exclusivos para miembros PMI, incluyendo estándares, plantillas y casos de estudio en gestión de proyectos.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Ver biblioteca</a>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fab fa-linkedin"></i>
+                    </div>
+                    <h3>Comunidades LinkedIn</h3>
+                    <p>Grupos especializados como "SAP Project Managers", "S/4HANA Professionals" y "SAP Implementation Experts".</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Unirse</a>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-chart-line"></i>
+                    </div>
+                    <h3>Casos de Éxito</h3>
+                    <p>Estudios de implementaciones exitosas de S/4HANA en diferentes industrias y regiones para aprender mejores prácticas.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Leer casos</a>
+                </div>
+
+                <div class="card fade-in">
+                    <div class="card-icon">
+                        <i class="fas fa-podcast"></i>
+                    </div>
+                    <h3>Podcasts y Webinars</h3>
+                    <p>Contenido actualizado sobre tendencias en SAP, metodologías ágiles y liderazgo de proyectos de transformación digital.</p>
+                    <a href="#" style="color: #3b82f6; text-decoration: none; font-weight: 500;">→ Escuchar</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq">
+        <div class="container">
+            <h2 class="section-title fade-in">
+                <i class="fas fa-question-circle"></i>
+                Preguntas Frecuentes
+            </h2>
+
+            <div class="faq-container">
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <span>¿Se necesita saber SAP técnico o funcional para ser PM?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>No es necesario ser un experto técnico o funcional, pero sí debes tener conocimientos generales de los módulos SAP, comprensión de procesos de negocio y capacidad de comunicarte efectivamente con consultores técnicos y funcionales. Lo más importante es entender cómo los diferentes componentes se integran para cumplir los objetivos del negocio.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <span>¿Qué proyectos SAP pagan mejor para PMs?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Los proyectos mejor remunerados incluyen: migraciones de ECC a S/4HANA, implementaciones globales multi-país, proyectos de transformación digital con integración cloud, y roll-outs internacionales. Los salarios varían entre $80,000-$150,000+ USD anuales dependiendo de la experiencia, ubicación y complejidad del proyecto.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <span>¿Qué duración típica tienen los proyectos SAP S/4HANA?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Los proyectos varían significativamente: implementaciones Greenfield (12-18 meses), migraciones Brownfield (8-15 meses), roll-outs por país (3-6 meses cada uno), y proyectos de mejoras continuas (2-6 meses). Los factores clave incluyen tamaño de la organización, complejidad de procesos y nivel de customización requerido.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <span>¿Es viable ser PM SAP sin experiencia técnica?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolutamente. Muchos PMs exitosos provienen de backgrounds de negocio, consultoría o gestión de proyectos tradicional. Lo crucial es desarrollar comprensión de procesos empresariales, habilidades de liderazgo y capacidad de traducir requerimientos técnicos en valor de negocio. La experiencia técnica profunda es responsabilidad del equipo técnico.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item fade-in">
+                    <div class="faq-question">
+                        <span>¿Puedo aplicar a proyectos internacionales desde Perú o LATAM?</span>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Sí, existe gran demanda de PMs SAP bilingües para proyectos internacionales. Las consultoras globales como Accenture, Deloitte, IBM y Capgemini frecuentemente buscan talento LATAM para proyectos remotos o con viajes. El dominio del inglés, certificaciones reconocidas y experiencia en proyectos multi-país son factores clave para acceder a estas oportunidades.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Contacto</h3>
+                    <p><i class="fas fa-envelope"></i> contacto@sappmguide.com</p>
+                    <p><i class="fas fa-phone"></i> +51 999 123 456</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Lima, Perú</p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Síguenos</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fas fa-blog"></i></a>
+                    </div>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Recursos</h3>
+                    <p><a href="#">Plantillas PM</a></p>
+                    <p><a href="#">Casos de Estudio</a></p>
+                    <p><a href="#">Blog SAP</a></p>
+                    <p><a href="#">Newsletter</a></p>
+                </div>
+
+                <div class="footer-section">
+                    <h3>Legal</h3>
+                    <p><a href="#">Política de Privacidad</a></p>
+                    <p><a href="#">Términos de Uso</a></p>
+                    <p><a href="#">Cookies</a></p>
+                    <p><a href="#">Aviso Legal</a></p>
+                </div>
+            </div>
+
+            <div style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 2rem; margin-top: 2rem; text-align: center;">
+                <p>&copy; 2025 Guía PM SAP. Todos los derechos reservados.</p>
+                <p style="font-size: 0.9rem; opacity: 0.7;">Desarrollado por especialistas en gestión de proyectos SAP</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // FAQ toggle functionality
+        document.querySelectorAll('.faq-question').forEach(question => {
+            question.addEventListener('click', () => {
+                const faqItem = question.parentElement;
+                const isActive = faqItem.classList.contains('active');
+                
+                // Close all FAQ items
+                document.querySelectorAll('.faq-item').forEach(item => {
+                    item.classList.remove('active');
+                });
+                
+                // Open clicked item if it wasn't active
+                if (!isActive) {
+                    faqItem.classList.add('active');
+                }
+            });
+        });
+
+        // Intersection Observer for fade-in animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -50px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, observerOptions);
+
+        // Observe all fade-in elements
+        document.querySelectorAll('.fade-in').forEach(el => {
+            observer.observe(el);
+        });
+
+        // Add active class to navigation items based on scroll position
+        window.addEventListener('scroll', () => {
+            const sections = document.querySelectorAll('section');
+            const navLinks = document.querySelectorAll('.nav-menu a');
+            
+            let current = '';
+            sections.forEach(section => {
+                const sectionTop = section.offsetTop;
+                const sectionHeight = section.clientHeight;
+                if (scrollY >= (sectionTop - 200)) {
+                    current = section.getAttribute('id');
+                }
+            });
+
+            navLinks.forEach(link => {
+                link.classList.remove('active');
+                if (link.getAttribute('href') === `#${current}`) {
+                    link.classList.add('active');
+                }
+            });
+        });
+    </script>
+
+    <style>
+        .nav-menu a.active {
+            background: rgba(255, 255, 255, 0.3);
+            transform: translateY(-2px);
+        }
+    </style>
+</body>
+</html>
